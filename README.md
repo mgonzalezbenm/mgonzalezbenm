@@ -1,16 +1,14 @@
 <div align="center"><a id="top"></a>
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07111F,45:082B3A,100:0D9488&text=MAR%C3%8DA%20GONZ%C3%81LEZ&fontColor=F0FDFA&fontSize=48&fontAlignY=42&desc=DATA%20ANALYTICS%20%20%E2%80%A2%20%20BIOINFORMATICS%20%20%E2%80%A2%20%20AI&descAlignY=62&descSize=15&animation=fadeIn" width="100%" alt="María González — Data Analytics, Bioinformatics and AI"/>
-<a href="mailto:mgonzalezbenm@gmail.com"><img src="https://img.shields.io/badge/LET'S%20TALK-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/mar%C3%ADa-gonz%C3%A1lez-ben/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/mgonzalezbenm"><img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:mgonzalezbenm@gmail.com"><img src="https://img.shields.io/badge/LET'S%20TALK-0D9488?style=for-the-badge&logo=gmail&logoColor=Black" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/mar%C3%ADa-gonz%C3%A1lez-ben/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor= Black" alt="LinkedIn"/></a>
+<a href="https://github.com/mgonzalezbenm"><img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=github&logoColor=Black" alt="GitHub"/></a>
 
 
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=850&color=45E3D0&center=true&vCenter=true&width=760&lines=I+turn+complex+data+into+clear+insights.;Science+meets+analytics+and+technology.;Curious+mind.+Analytical+thinking.+Real+impact." alt="Animated tagline"/></a>
 
 <sub>SCIENCE-DRIVEN THINKING  ·  DATA-POWERED DECISIONS  ·  CONTINUOUS LEARNING</sub>
-
-
 
 About  ·  Projects  ·  Toolkit  ·  Journey  ·  Activity  ·  Contact
 </div><a id="about"></a>
