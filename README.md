@@ -4,54 +4,42 @@
 
 <img src="assets/hero.svg" width="100%" alt="María González — Bioinformática, Data Analytics y Aviación"/>
 
-<br/>
-
+<p align="center">
 <a href="mailto:mgonzalezbenm@gmail.com"><img src="https://img.shields.io/badge/Email-mgonzalezbenm%40gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/mar%C3%ADa-gonz%C3%A1lez-ben/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="#proyecto-estrella"><img src="https://img.shields.io/badge/Proyecto%20estrella-✈️%20Vuelos%20%26%20Clima-F59E0B?style=for-the-badge" alt="Proyecto estrella"/></a>
+</p>
 
-<br/><br/>
-
-**[Sobre mí](#sobre-mi)** &nbsp;·&nbsp; **[Proyecto estrella](#proyecto-estrella)** &nbsp;·&nbsp; **[Más proyectos](#mas-proyectos)** &nbsp;·&nbsp; **[Toolkit](#toolkit)** &nbsp;·&nbsp; **[Trayectoria](#trayectoria)** &nbsp;·&nbsp; **[Contacto](#contacto)**
+<p align="center">
+<a href="#sobre-mi"><img src="https://img.shields.io/badge/01-Sobre%20m%C3%AD-0D9488?style=flat-square&labelColor=0B2535" alt="Sobre mí"/></a>
+<a href="#proyecto-estrella"><img src="https://img.shields.io/badge/02-Proyecto%20estrella-0D9488?style=flat-square&labelColor=0B2535" alt="Proyecto estrella"/></a>
+<a href="#mas-proyectos"><img src="https://img.shields.io/badge/03-M%C3%A1s%20proyectos-0D9488?style=flat-square&labelColor=0B2535" alt="Más proyectos"/></a>
+<a href="#toolkit"><img src="https://img.shields.io/badge/04-Toolkit-0D9488?style=flat-square&labelColor=0B2535" alt="Toolkit"/></a>
+<a href="#trayectoria"><img src="https://img.shields.io/badge/05-Trayectoria-0D9488?style=flat-square&labelColor=0B2535" alt="Trayectoria"/></a>
+<a href="#contacto"><img src="https://img.shields.io/badge/06-Contacto-0D9488?style=flat-square&labelColor=0B2535" alt="Contacto"/></a>
+</p>
 
 </div>
-
-<br/>
 
 <a id="sobre-mi"></a>
 
 ## 🧬 Sobre mí
 
-<table>
-<tr>
-<td width="60%" valign="top">
+Soy **bioquímica y bioinformática** y trabajo como **analista de datos**. Vengo del laboratorio, así que trato los datos como una muestra: **se audita, se documenta cada decisión y no se afirma nada que la estadística no sostenga.**
 
-Soy **bioquímica y bioinformática** y trabajo como **analista de datos**. Vengo del laboratorio, así que trato los datos como una muestra: **se audita, se documenta cada decisión y no se afirma nada que la estadística no sostenga**.
+<img src="assets/stats.svg" width="100%" alt="Cifras clave: 1.138.858 registros, 49 variables, 35 aeropuertos, ~50 expedientes de I+D+i, 64 consultas SQL y 41 katas"/>
+
+### Así trabajo
+
+<img src="assets/method.svg" width="100%" alt="Audito, documento, contrasto"/>
+
+### En qué ando
 
 - 🔬 Investigación biomédica y **molecular docking** (Universidad de Navarra)
 - 📊 Limpieza, EDA, inferencia estadística y dashboards en **Power BI**
-- 💼 **~50 expedientes de I+D+i** financiados y certificados ante el Ministerio de Ciencia
+- 💼 Análisis técnico y económico de proyectos de **I+D+i** (Mecides)
 - 🤖 Máster en Data Analytics con **especialización en desarrollo de IA**
 - ✈️ Me interesa especialmente la **aviación y la gestión del tráfico aéreo**: datos operativos, meteorología y puntualidad
-
-</td>
-<td width="40%" valign="middle" align="center">
-
-### 1.138.858
-<sub>registros de vuelos<br/>en mi TFM</sub>
-
-### 49
-<sub>variables en el dataset<br/>final integrado</sub>
-
-### 35
-<sub>aeropuertos<br/>(69,2 % del tráfico)</sub>
-
-### 64 + 41
-<sub>consultas SQL<br/>+ katas de Python</sub>
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -64,8 +52,6 @@ Soy **bioquímica y bioinformática** y trabajo como **analista de datos**. Veng
 <div align="center">
 <img src="assets/results.svg" width="100%" alt="Puntualidad por franja horaria, clima adverso y nieve"/>
 </div>
-
-<br/>
 
 **Lectura conjunta:** el clima, y sobre todo la nieve, es real y medible, pero **la franja horaria pesa más que el clima** y ningún factor aislado explica gran parte del problema. Es lo esperable en un sistema interconectado donde un retraso se propaga entre vuelos, aeronaves y tripulaciones.
 
@@ -272,8 +258,6 @@ EDA de ventas minoristas: limpieza, rentabilidad, impacto del descuento y **dash
 
 **Me interesa:** Data Analytics · Business Intelligence · Data Science · IA &nbsp;|&nbsp; **Sectores:** Aviación · Salud y biotecnología · Investigación
 
-<br/>
-
 <a href="mailto:mgonzalezbenm@gmail.com"><img src="https://img.shields.io/badge/Escr%C3%ADbeme-mgonzalezbenm%40gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://www.linkedin.com/in/mar%C3%ADa-gonz%C3%A1lez-ben/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
@@ -291,8 +275,6 @@ EDA de ventas minoristas: limpieza, rentabilidad, impacto del descuento y **dash
 Biochemist and bioinformatician turned data analyst. I audit, document and test before I claim anything. My flagship project analyses **1.14 M US domestic flights** joined with daily weather at 35 airports: snow drops on-time performance from 80.8 % to 56.4 %, yet effect sizes stay small and time of day matters more than weather. The pipeline is portable to European data (Eurocontrol, Aena). Open to Data Analytics, BI, Data Science and AI roles — especially in aviation and healthcare.
 
 </details>
-
-<br/>
 
 <em>«La ciencia me da las preguntas. Los datos me ayudan a encontrar las respuestas.»</em>
 
