@@ -1,211 +1,117 @@
 <div align="center"><a id="top"></a>
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:07111F,45:082B3A,100:0D9488&text=MAR%C3%8DA%20GONZ%C3%81LEZ&fontColor=F0FDFA&fontSize=48&fontAlignY=42&desc=DATA%20ANALYTICS%20%20%E2%80%A2%20%20BIOINFORMATICS%20%20%E2%80%A2%20%20AI&descAlignY=62&descSize=15&animation=fadeIn" width="100%" alt="María González — Data Analytics, Bioinformatics and AI"/>
-<a href="mailto:mgonzalezbenm@gmail.com"><img src="https://img.shields.io/badge/LET'S%20TALK-0D9488?style=for-the-badge&logo=gmail&logoColor=Black" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/mar%C3%ADa-gonz%C3%A1lez-ben/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor= Black" alt="LinkedIn"/></a>
-<a href="https://github.com/mgonzalezbenm"><img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=github&logoColor=Black" alt="GitHub"/></a>
+<!-- Replace these two URLs with your own uploaded banner assets when ready.
+     GitHub supports theme-aware images through <picture>. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:101C2B,55:123B45,100:1B8A78&text=MAR%C3%8DA%20GONZ%C3%81LEZ&fontColor=F4F7F8&fontSize=46&fontAlignY=43&desc=SCIENCE%20%E2%80%A2%20DATA%20%E2%80%A2%20TECHNOLOGY&descAlignY=68&descSize=15">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:F1F5F4,55:E4EFEB,100:D5EAE3&text=MAR%C3%8DA%20GONZ%C3%81LEZ&fontColor=18352F&fontSize=46&fontAlignY=43&desc=SCIENCE%20%E2%80%A2%20DATA%20%E2%80%A2%20TECHNOLOGY&descAlignY=68&descSize=15">
+  <img alt="María González — Science, Data and Technology" src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:101C2B,55:123B45,100:1B8A78&text=MAR%C3%8DA%20GONZ%C3%81LEZ&fontColor=F4F7F8&fontSize=46&fontAlignY=43&desc=SCIENCE%20%E2%80%A2%20DATA%20%E2%80%A2%20TECHNOLOGY&descAlignY=68&descSize=15">
+</picture>Biochemist & Bioinformatician · Data Analytics · R&D&I
 
 
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2600&pause=850&color=45E3D0&center=true&vCenter=true&width=760&lines=I+turn+complex+data+into+clear+insights.;Science+meets+analytics+and+technology.;Curious+mind.+Analytical+thinking.+Real+impact." alt="Animated tagline"/></a>
+I connect scientific knowledge, analytical thinking and technology to make complex information useful.
+</div>About
+I'm a Biochemist and Bioinformatician with a background spanning biomedical research, data analysis and the technical and financial management of R&D&I projects.
 
-<sub>SCIENCE-DRIVEN THINKING  ·  DATA-POWERED DECISIONS  ·  CONTINUOUS LEARNING</sub>
+My work sits at the intersection of science, data and business. I have worked with scientific and project information, assessed technical and economic feasibility, and developed analytical projects — from data preparation and exploratory analysis to statistical interpretation and visualisation.
 
-About  ·  Projects  ·  Toolkit  ·  Journey  ·  Activity  ·  Contact
-</div><a id="about"></a>
-01   THE MIND BEHIND THE DATA
-<table>
-<tr>
-<td width="62%" valign="top">Hi, I'm María. 👋
-I'm a Biochemist and Bioinformatician focused on Data Analytics, interested in the questions that emerge when science, technology and data come together.
+I enjoy understanding the question behind a dataset, making information reliable, and communicating findings clearly. I'm particularly interested in opportunities across Data Analytics, Business Intelligence, Data Science and applied AI, especially in life sciences, healthcare, research and technology.
 
-My background combines biomedical research, statistical analysis and technical and financial management of R&D&I projects in the pharmaceutical and biotechnology sectors.
+What I bring
+- Scientific training and a research-oriented approach to problem solving.
+- Hands-on experience analysing and managing complex R&D&I project information.
+- Practical work with Python, R, SQL, statistics and data visualisation.
+- The ability to connect technical detail with business and project context.
+Selected projects
+A selection of projects that shows how I approach data: understand the problem, prepare the evidence, analyse it and communicate what it means.
+✈️ Flight delays & weather — Master's thesis
+1.14M+ US domestic flight records · 35 airports · Q1 2025
 
-I enjoy turning messy information into reliable data, exploring patterns and translating analysis into insights that people can actually use.
+An end-to-end analytical study exploring how weather conditions relate to flight punctuality, combining aviation records with daily meteorological data.
+- Data cleaning, quality checks and integration.
+- Exploratory data analysis and statistical inference.
+- Multiple-testing correction (FDR).
+- Power BI dashboard and interpretation of findings.
+One finding: punctuality in the analysed comparison was 80.8% on non-snow days versus 56.4% on snowy days. This is an observed association in the study, not proof that weather alone explains delays.
 
-What makes my perspective different? I don't approach data only as numbers: I bring scientific rigor, curiosity and an understanding of the context behind them.
-- 🔬 Biomedical research & bioinformatics
-- 📊 Data cleaning, EDA & statistical analysis
-- 💼 Around 50 funded and certified R&D&I project files managed
-- 🤖 Currently deepening my knowledge of AI development
-- 🌍 Interested in Data Analytics, BI, Data Science and AI opportunities
-</td>
-<td width="38%" valign="middle" align="center"><img src="https://skillicons.dev/icons?i=python,r,postgres,mysql,sklearn&theme=dark" alt="Core technical tools" width="190"/>
+Explore the repository →
+🎓 Predicting academic performance — Machine Learning
+A predictive modelling project exploring student performance using regression and classification approaches.
+- Data preparation and preprocessing.
+- Regression and classification models.
+- Class-imbalance considerations.
+- Model evaluation and interpretation.
+Explore the repository →
+🏦 Banking marketing — Exploratory Data Analysis
+An exploratory analysis of a banking marketing campaign to understand customer behaviour and identify patterns in the data.
+- Data cleaning and transformation.
+- Descriptive statistics and exploratory analysis.
+- Visualisation and interpretation of findings.
+Explore the repository →
+🎬 Sakila — SQL analysis
+A collection of 64 SQL queries using the Sakila relational database.
+- Multi-table joins and aggregations.
+- Subqueries, views and temporary tables.
+- Structured querying and relational data exploration.
+Explore the repository →
+🛒 Superstore — Retail analytics
+An exploratory retail-sales project focused on trends, profitability, discounts and geographical patterns, including an interactive dashboard.
 
+Explore the repository →
+🐍 Python practice — 41 katas
+A documented collection of Python exercises covering fundamentals, functions, exceptions, object-oriented programming and functional programming.
 
-<img src="https://img.shields.io/badge/SCIENCE-0B2535?style=flat-square&labelColor=0B2535" alt="Science"/>
-<img src="https://img.shields.io/badge/DATA-0D9488?style=flat-square&labelColor=0D9488" alt="Data"/>
-<img src="https://img.shields.io/badge/AI-155E75?style=flat-square&labelColor=155E75" alt="AI"/>
+Explore the repository →
+Technical toolkit
+Area	Tools & methods
+Programming	Python · R · SQL
+Data analysis	Pandas · NumPy · Exploratory Data Analysis · Data cleaning
+Statistics	Hypothesis testing · Statistical inference · Regression · ANOVA
+Machine Learning	Scikit-learn · Predictive modelling · Model evaluation
+Visualisation & BI	Power BI · Matplotlib · Seaborn · Excel
+Databases	PostgreSQL · MySQL
+Scientific background	Bioinformatics · Gene expression · Molecular docking · Biomedical research
+Workflow	Jupyter Notebook · RStudio · Git · GitHub
+Experience & education
+R&D&I Project Analyst & Consultant · MECIDES
+June 2024 – Present
 
+Technical and financial analysis of R&D&I projects in pharmaceutical, biotechnology and software-related contexts. Preparation and review of technical and economic documentation, project feasibility and funding follow-up. Experience managing approximately 50 project files certified or funded before Spain's Ministry of Science.
 
-<sub>BRIDGING DISCIPLINES.
-BUILDING INSIGHTS.</sub>
-</td>
-</tr>
-</table>A few numbers that tell part of my story
-<div align="center"><table>
-<tr>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/1.14M%2B-071D2B?style=for-the-badge" alt="1.14 million plus"/>
-<br/><sub>FLIGHT RECORDS<br/>IN MY THESIS</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/50%2B-071D2B?style=for-the-badge" alt="50 plus"/>
-<br/><sub>R%26D&I PROJECT<br/>FILES MANAGED</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/35-071D2B?style=for-the-badge" alt="35"/>
-<br/><sub>AIRPORTS<br/>ANALYZED</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://img.shields.io/badge/TOP%20100-071D2B?style=for-the-badge" alt="Top 100"/>
-<br/><sub>TALENTUM<br/>PROGRAM</sub>
-</td>
-</tr>
-</table></div><a id="projects"></a>
-02   SELECTED WORK / PROJECT LAB
-<sub>REAL QUESTIONS. REAL DATA. REPRODUCIBLE ANALYSIS.</sub>
+Data Analyst Trainee · Kreativstorm
+2024
 
-These projects reflect how I explore datasets, apply analytical methods and communicate results. Select a project to explore its repository.
-<table>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/mgonzalezbenm/vuelos-clima-eda">
-<img src="https://img.shields.io/badge/PROJECT_01-FLIGHTS_%26_WEATHER-0D9488?style=for-the-badge&logo=airplane&logoColor=white" alt="Project 1 — Flights and weather"/>
-</a>✈️ When weather meets aviation
-Flight delays & meteorological conditions
+Statistical analysis using SPSS and RStudio, including z-scores, t-tests, ANOVA and hypothesis testing.
 
-Analysis of more than 1.1 million US domestic flight records, combining aviation and weather data to investigate punctuality patterns.
-- Data cleaning, quality checks and integration
-- Exploratory Data Analysis
-- Statistical inference and FDR correction
-- Power BI dashboard
-A result from the analysis: punctuality was 80.8% in the comparison group and 56.4% on snowy days.
+Research Intern — Pharmaceutical Technology & Chemistry · University of Navarra
+2022 – 2024
 
-Python Pandas NumPy SciPy Power BI
+Research involving the synthesis of cyclopeptides with antitumour activity and molecular docking simulations to explore potential therapeutic candidates.
 
-<a href="https://github.com/mgonzalezbenm/vuelos-clima-eda">↗ Explore repository</a>
-</td>
-<td width="50%" valign="top"><a href="https://github.com/mgonzalezbenm/prediccion-rendimiento-academico-ml">
-<img src="https://img.shields.io/badge/PROJECT_02-MACHINE_LEARNING-155E75?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Project 2 — Machine Learning"/>
-</a>🎓 Can we predict academic performance?
-Academic performance prediction
+Research Collaborator — Biochemistry & Genetics · University of Navarra
+2022 – 2024
 
-A Machine Learning project exploring student performance through predictive modeling.
-- Data preparation and preprocessing
-- Regression and classification
-- Class imbalance considerations
-- Model evaluation and interpretation
-Python Pandas Scikit-learn ML
-
-<a href="https://github.com/mgonzalezbenm/prediccion-rendimiento-academico-ml">↗ Explore repository</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="https://github.com/mgonzalezbenm/eda-marketing-bancario">
-<img src="https://img.shields.io/badge/PROJECT_03-BANKING_ANALYTICS-2563A6?style=for-the-badge&logo=databricks&logoColor=white" alt="Project 3 — Banking analytics"/>
-</a>🏦 Understanding customer behavior
-Banking marketing campaign analysis
-
-Exploratory analysis of a banking campaign to identify patterns and better understand customer behavior.
-- Data preparation and cleaning
-- Descriptive statistics
-- Data exploration and visualization
-- Interpretation of analytical findings
-Python Pandas Matplotlib Seaborn
-
-<a href="https://github.com/mgonzalezbenm/eda-marketing-bancario">↗ Explore repository</a>
-</td>
-<td width="50%" valign="top"><a href="https://github.com/mgonzalezbenm/Sakila-SQL-Analysis">
-<img src="https://img.shields.io/badge/PROJECT_04-SQL%20%2F%20DATABASES-0F766E?style=for-the-badge&logo=postgresql&logoColor=white" alt="Project 4 — SQL"/>
-</a>🗄️ Querying data with purpose
-Sakila SQL Analysis
-
-A collection of 64 SQL queries designed to explore and retrieve information from a relational database.
-- Multi-table JOIN operations
-- Aggregations and subqueries
-- Views and temporary tables
-- Structured data retrieval
-SQL PostgreSQL
-
-<a href="https://github.com/mgonzalezbenm/Sakila-SQL-Analysis">↗ Explore repository</a>
-</td>
-</tr>
-</table><details>
-<summary><b>＋ Explore more projects and coding practice</b></summary>
-Project	Focus	Repository
-Superstore Analysis	Retail sales, profitability and business insights	Open project ↗
-Python Katas	41 exercises: Python fundamentals, functions and OOP	Open project ↗
-</details><a id="toolkit"></a>
-03   MY TOOLKIT
-<sub>TOOLS ARE IMPORTANT. KNOWING WHEN AND WHY TO USE THEM MATTERS MORE.</sub>
-<div align="center">PROGRAMMING & DATA
-<img src="https://skillicons.dev/icons?i=python,r,postgres,mysql&theme=dark" alt="Python, R, PostgreSQL and MySQL"/>
-
-
-ANALYTICS & VISUALIZATION
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-<img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white" alt="RStudio"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-<img src="https://img.shields.io/badge/Seaborn-76B7B2?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/></div>Analytical methods
-Data cleaning   Exploratory Data Analysis   Hypothesis testing
-Statistical inference   Regression   Classification
-Data visualization   Scientific data analysis   Molecular docking
-<a id="journey"></a>
-04   THE JOURNEY SO FAR
-```mermaid
-flowchart TD
-    A["🧬 BIOCHEMISTRY<br/>Biomedical research"] --> B["🔬 BIOINFORMATICS<br/>Scientific data & molecular docking"]
-    B --> C["📊 DATA ANALYTICS<br/>Statistics, Python, SQL & BI"]
-    C --> D["💼 R&D&I PROJECTS<br/>Technical and financial analysis"]
-    D --> E["🤖 WHAT'S NEXT?<br/>AI & data-driven solutions"]
-    style A fill:#102A43,stroke:#35D0C5,color:#E6FFFB
-    style B fill:#102A43,stroke:#35D0C5,color:#E6FFFB
-    style C fill:#103B4A,stroke:#35D0C5,color:#E6FFFB
-    style D fill:#103B4A,stroke:#35D0C5,color:#E6FFFB
-    style E fill:#075E54,stroke:#5EEAD4,color:#FFFFFF
-```
-Period	Experience
-2025–2026	MSc in Data Analytics · thePower Tech School; AI development specialization
-2024–Present	R&D&I Project Analyst & Consultant · Mecides
-2024	Data Analyst Trainee · Kreativstorm
-2022–2024	Research Intern · Pharmaceutical Technology and Chemistry, University of Navarra
-2022–2024	Research Collaborator · Biochemistry and Genetics, University of Navarra
-2020–2024	BSc Biochemistry (Biomedical) + Diploma in Bioinformatics · University of Navarra
-2022–2023	Business Fundamentals · Harvard Business School
+Biomedical research related to diabetes and gene expression, including laboratory assays and experimental work.
+Education
+- MSc in Data Analytics · thePower Tech School · 2026
+- BSc in Biochemistry (Biomedical) + Diploma in Bioinformatics · University of Navarra · 2020–2024
+- Business Fundamentals · Harvard Business School · 2022–2023
 Recognition
-- 🏆 Agrojoven 2025 — Business Idea Award, Cabildo Insular de Tenerife.
-- ⭐ Talentum Program — selected among the 100 students with the greatest talent at the University of Navarra.
-- 🔬 Member of Women for Science, University of Navarra.
-<a id="activity"></a>
-05   THE GITHUB CORNER
-<sub>A LIVE SNAPSHOT OF MY OPEN-SOURCE WORK AND CONTRIBUTIONS.</sub>
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=mgonzalezbenm&show_icons=true&hide_border=true&bg_color=07111F&title_color=45E3D0&icon_color=45E3D0&text_color=DCE7F3&rank_icon=github" height="170" alt="GitHub profile statistics"/>
-<img src="https://streak-stats.demolab.com?user=mgonzalezbenm&hide_border=true&background=07111F&ring=45E3D0&fire=45E3D0&currStreakLabel=45E3D0&sideLabels=DCE7F3&dates=91A4B7" height="170" alt="GitHub contribution streak"/>
+- Agrojoven 2025 · Business Idea Award, Cabildo Insular de Tenerife.
+- Talentum Program · Selected among the 100 students with the greatest talent at the University of Navarra.
+- Women for Science · University of Navarra.
+Beyond the datasets
+I’m curious about projects that bring together different disciplines. I’m especially interested in how data and technology can contribute to better decisions in healthcare, biotechnology, research and business.
 
+I value scientific rigour, clear communication, continuous learning and collaboration across teams.
+Let's connect
+I'm open to opportunities where I can contribute analytical thinking, scientific perspective and a practical approach to solving problems.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mgonzalezbenm&bg_color=07111F&color=DCE7F3&line=45E3D0&point=FFFFFF&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph"/></div><sub>Note: these cards are served by external services and may occasionally be unavailable or take time to update.</sub>
-<a id="contact"></a>
-06   OPEN TO WHAT'S NEXT
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D9488,50:45E3D0,100:155E75" width="100%" alt=""/>Let's turn questions into insights.
-I'm looking to join a team where I can contribute analytical thinking, scientific rigor and curiosity — and keep growing through meaningful challenges.
+Interested in: Data Analytics · Business Intelligence · Data Science · Bioinformatics · Applied AI · R&D&I
+- Email: mgonzalezbenm@gmail.com
+- LinkedIn: linkedin.com/in/maría-gonzález-ben
+- GitHub: github.com/mgonzalezbenm
+<div align="center">Science helps me ask better questions. Data helps me explore the answers.
 
-Interested in: Data Analytics · Business Intelligence · Data Science · AI
-Domains I find exciting: Healthcare · Biotechnology · Research · Business
-
-<a href="mailto:mgonzalezbenm@gmail.com"><img src="https://img.shields.io/badge/EMAIL%20ME-mgonzalezbenm%40gmail.com-0D9488?style=for-the-badge&logo=gmail&logoColor=white" alt="Email María"/></a>
-<a href="https://www.linkedin.com/in/mar%C3%ADa-gonz%C3%A1lez-ben/"><img src="https://img.shields.io/badge/CONNECT%20ON-LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-
-
-
-<sub>SPANISH · NATIVE  |  ENGLISH · B2  |  FRENCH · A1</sub>
-
-
-
-<em>"Science gives me the questions. Data helps me find the answers."</em>
-
-
-
-<a href="#top">↑ BACK TO TOP</a>
-</div><img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:07111F,50:082B3A,100:0D9488" width="100%" alt=""/>
+<a href="#top">Back to top ↑</a>
+</div>
